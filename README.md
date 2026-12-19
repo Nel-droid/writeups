@@ -13,7 +13,7 @@ Portfolio and short index: **[nel-droid.github.io/Resume](https://nel-droid.gith
 | Date | CVE | Product | Writeup |
 |---|---|---|---|
 | Oct 2026 | [CVE-2026-105835](https://www.cve.org/CVERecord?id=CVE-2026-105835) | Planka — MFA brute-force (9.1) | *soon* |
-| Aug 2026 | [CVE-2026-71206](https://www.cve.org/CVERecord?id=CVE-2026-71206) | Shiori — stale JWT (8.3) | *soon* |
+| Aug 2026 | [CVE-2026-71206](https://www.cve.org/CVERecord?id=CVE-2026-71206) | Shiori — stale JWT (8.3) | [`shiori-cve-2026-71206.md`](advisories/shiori-cve-2026-71206.md) |
 | Oct 2026 | [CVE-2026-106056](https://www.cve.org/CVERecord?id=CVE-2026-106056) | Rundeck — command injection (7.7) | *soon* |
 | Oct 2026 | [CVE-2026-105834](https://www.cve.org/CVERecord?id=CVE-2026-105834) | Rundeck — path traversal (7.1) | *soon* |
 | Aug 2026 | [CVE-2026-73529](https://www.cve.org/CVERecord?id=CVE-2026-73529) | Plainpad — brute-force (6.9) | *soon* |
