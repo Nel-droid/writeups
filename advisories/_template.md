@@ -58,4 +58,4 @@ What the patched code does. Why that's sufficient.
 
 ## Credit
 
-Reported by **[Eldor Nabijonov](https://nel-droid.github.io/Resume/)**.
+Reported by **[Eldor Nabijonov](https://cipheryx.github.io/Resume/)**.

@@ -4,7 +4,7 @@ Long-form advisories for vulnerabilities I've discovered and disclosed.
 Each file reconstructs the finding from the researcher's side of the screen —
 how the issue was found, the attack chain, vendor interaction, and the fix.
 
-Portfolio and short index: **[nel-droid.github.io/Resume](https://nel-droid.github.io/Resume/)**
+Portfolio and short index: **[cipheryx.github.io/Resume](https://cipheryx.github.io/Resume/)**
 
 ---
 
@@ -37,5 +37,5 @@ writeups land only after a patched release.
 
 ## Author
 
-Eldor Nabijonov · [Portfolio](https://nel-droid.github.io/Resume/) ·
-[LinkedIn](https://www.linkedin.com/in/eldor-nabijonov/) · [GitHub](https://github.com/Nel-droid)
+Eldor Nabijonov · [Portfolio](https://cipheryx.github.io/Resume/) ·
+[LinkedIn](https://www.linkedin.com/in/eldor-nabijonov/) · [GitHub](https://github.com/cipheryx)
