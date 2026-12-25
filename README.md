@@ -17,7 +17,7 @@ Portfolio and short index: **[cipheryx.github.io/Resume](https://cipheryx.github
 | Oct 2026 | [CVE-2026-106056](https://www.cve.org/CVERecord?id=CVE-2026-106056) | Rundeck — command injection (7.7) | *soon* |
 | Oct 2026 | [CVE-2026-105834](https://www.cve.org/CVERecord?id=CVE-2026-105834) | Rundeck — path traversal (7.1) | *soon* |
 | Aug 2026 | [CVE-2026-73529](https://www.cve.org/CVERecord?id=CVE-2026-73529) | Plainpad — brute-force (6.9) | *soon* |
-| Aug 2026 | [CVE-2026-72585](https://www.cve.org/CVERecord?id=CVE-2026-72585) | Grafana — authz bypass (6.5) | [`grafana-cve-2026-72585.md`](advisories/grafana-cve-2026-72585.md) |
+| Aug 2026 | [CVE-2026-72585](https://www.cve.org/CVERecord?id=CVE-2026-72585) | Grafana — authz bypass (CVE rejected 18 Aug 2026) | [research notes](https://github.com/cipheryx/CVE-2026-72585-PoC) |
 | Aug 2026 | [CVE-2026-71205](https://www.cve.org/CVERecord?id=CVE-2026-71205) | changedetection.io — brute-force (6.5) | *soon* |
 | Aug 2026 | [CVE-2026-71204](https://www.cve.org/CVERecord?id=CVE-2026-71204) | changedetection.io — mass-assignment (6.2) | *soon* |
 | Dec 2026 | [CVE-2026-73525](https://www.cve.org/CVERecord?id=CVE-2026-73525) | Hi.Events — formula injection (6.1) | *soon* |
